@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary-background: var(--primary-background);
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #1f2937;
+  --primary: #22c55e;
+  --primary-foreground: #ffffff;
+  --secondary: #f0fdf4;
+  --secondary-foreground: #166534;
+  --muted: #f9fafb;
+  --muted-foreground: #6b7280;
+  --accent: #dcfce7;
+  --accent-foreground: #15803d;
+  --destructive: #ef4444;
+  --destructive-foreground: #fafafa;
+  --border: #e5e7eb;
+  --input: #e5e7eb;
+  --ring: #22c55e;
+  --brightpath-600: #0a7a34;
+  --brightpath-50: #effef2;
+  --brightpath-500: #09A737;
+  --brightpath-700: #0B822F;
+  --primary-background: #F0FEF3;
+}
+
+* {
+  border-color: var(--border);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+.text-brightpath-600 {
+  color: var(--brightpath-600);
+}
+
+.text-brightpath-700 {
+  color: var(--brightpath-700);
+}
+
+.bg-brightpath-50 {
+  background-color: var(--brightpath-50);
+}
+
+.bg-brightpath-600 {
+  background-color: var(--brightpath-600);
+}
+
+.text-brightpath-500 {
+  color: var(--brightpath-500);
+}
+
+.hover\:text-brightpath-600:hover {
+  color: var(--brightpath-600);
+}
+
+.hover\:bg-brightpath-50:hover {
+  background-color: var(--brightpath-50);
+}
+
+.brightpath-button-outline {
+  /* border: 1px solid var(--brightpath-600); */
+  color: #ffff;
+  background-color: var(--brightpath-600);
+  transition: all 0.2s ease-in-out;
+  padding: 0.375rem 0.875rem;
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: 0.875rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  cursor: pointer;
+  height: 2.25rem;
+}
+
+.brightpath-button-hover {
+  background-color: var(--brightpath-500);
+}
+
+.brightpath-button-primary {
+  background-color: var(--brightpath-600);
+  color: white;
+  border: 1px solid var(--brightpath-600);
+  transition: all 0.2s ease-in-out;
+  padding: 0.375rem 0.875rem;
+  border-radius: 9999px;
+  font-weight: 500;
+  font-size: 0.875rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  cursor: pointer;
+  height: 2.25rem;
+}
+
+.brightpath-button-primary:hover {
+  background-color: var(--brightpath-700);
+  border-color: var(--brightpath-700);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* @layer components {
+  .curriculum-{
+    @apply bg-brightpath-50 text-brightpath-700;
+  }
+} */
+
+.animate-slide-in {
+  opacity: 0;
+  transform: translateX(-30px);
+  animation: slideIn 0.8s ease-out forwards;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}

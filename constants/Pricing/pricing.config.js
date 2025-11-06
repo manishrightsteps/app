@@ -1,0 +1,80 @@
+import { Award, BookOpen } from "lucide-react";
+
+export const pricingConfig = {
+  moneySaved: 20,
+  pricingPlans: [
+    {
+      name: "Standard",
+      monthlyPrice: "£7.99",
+      annualPrice: "£76.70",
+      description: "For committed individual learners",
+      icon: <BookOpen className="h-6 w-6 text-green-600" />,
+      features: [
+        { text: "Full access to all courses", included: true },
+        { text: "Comprehensive progress tracking", included: true },
+        { text: "Unlimited learning hours", included: true },
+        { text: "Access on multiple devices", included: true },
+        { text: "Weekly assessments", included: true },
+        { text: "Personalized learning path", included: true },
+        { text: "Limited 1-on-1 tutoring", included: false },
+        { text: "Certificates", included: false },
+      ],
+      popular: true,
+    },
+    {
+      name: "Premium",
+      monthlyPrice: "£15.99",
+      annualPrice: "£153.50",
+      description: "For serious learners seeking excellence",
+      icon: <Award className="h-6 w-6 text-amber-600" />,
+      features: [
+        { text: "Full access to all courses", included: true },
+        { text: "Comprehensive progress tracking", included: true },
+        { text: "Unlimited learning hours", included: true },
+        { text: "Access on all devices", included: true },
+        { text: "Daily assessments", included: true },
+        { text: "Advanced personalized learning path", included: true },
+        { text: "Unlimited 1-on-1 tutoring", included: true },
+        { text: "Official certificates", included: true },
+      ],
+    },
+  ],
+  plans: [
+    {
+      name: "Standard",
+      monthlyPrice: "£7.99",
+      annualPrice: "£76.70",
+      color: "text-green-600",
+      bgColor: "bg-green-50",
+    },
+    {
+      name: "Premium",
+      monthlyPrice: "£15.99",
+      annualPrice: "£153.50",
+      color: "text-purple-600",
+      bgColor: "bg-purple-50",
+    },
+  ],
+  features: [
+    { name: "Price", type: "price" },
+    {
+      name: "Number of Devices Covered",
+      values: ["All devices, 1 location", "All devices, 1 location"],
+    },
+    { name: "Up to 180 Days of Video Event History", values: [true, true] },
+    { name: "Person and Package Alerts", values: [true, true] },
+    { name: "Vehicle Detection", values: [true, true] },
+    { name: "Video Preview Alerts", values: [true, true], new: true },
+    { name: "10% off Select Products at Ring.com", values: [true, true] },
+    {
+      name: "Live View",
+      values: ["Extended", "Continuous"],
+      special: [true, true],
+    },
+    { name: "Live View Picture-in-Picture", values: [true, true] },
+    { name: "Multi-Cam Live View", values: [true, true] },
+    { name: "Doorbell Calls", values: [true, true], new: [true, true] },
+    { name: "Daily Event Summary", values: [true, true] },
+    { name: "Device Modes", values: [true, true] },
+  ],
+};
